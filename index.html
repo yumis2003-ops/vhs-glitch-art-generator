@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VHS GLITCH GENERATOR</title>
+    <meta name="description" content="Convert your images into 80s Cyberpunk VHS Glitch Art.">
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Share+Tech+Mono&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1 class="glitch-text" data-text="VHS GLITCH GENERATOR">VHS GLITCH GENERATOR</h1>
+            <p class="subtitle">// INITIATE PIXEL MANIPULATION SEQUENCE</p>
+        </header>
+
+        <main>
+            <div class="controls">
+                <label for="imageUpload" class="btn primary-btn" id="uploadLabel">
+                    [ UPLOAD_IMAGE ]
+                </label>
+                <input type="file" id="imageUpload" accept="image/*" hidden>
+                
+                <button id="glitchBtn" class="btn secondary-btn" disabled>[ APPLY_GLITCH ]</button>
+                <button id="resetBtn" class="btn reset-btn" disabled>[ RESET ]</button>
+                <button id="downloadBtn" class="btn accent-btn" disabled>[ DOWNLOAD ]</button>
+            </div>
+
+            <div class="canvas-wrapper">
+                <div class="scanlines"></div>
+                <div class="canvas-container">
+                    <canvas id="glitchCanvas"></canvas>
+                </div>
+                <div id="placeholder" class="blink">NO SIGNAL</div>
+            </div>
+        </main>
+    </div>
+    <script src="app.js"></script>
+</body>
+</html>
